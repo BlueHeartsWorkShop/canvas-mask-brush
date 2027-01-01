@@ -1,6 +1,6 @@
 {
   "name": "@blueheartsworkshop/canvas-mask-brush",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Zero-dependency pure Canvas/Uint8Array manual mask brush and eraser stroke engine compatible with @blueheartsworkshop/canvas-magic-wand.",
   "keywords": [
     "canvas",
